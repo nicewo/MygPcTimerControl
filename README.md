@@ -60,6 +60,14 @@ Komut satırı:
 - Çalışma saati dışındaki overlay davranışının kullanıcı ihtiyaçlarına uygun olduğunu test edin.
 - Uygulama güncelleme akışını ve başarısız ağ bağlantısı senaryolarını test edin.
 
+## Ekran görüntüleri
+
+Demo verilerle üretilmiştir (`tools\screenshots.ps1`).
+
+![Geri sayım](docs/screenshots/01-geri-sayim.png)
+
+![Süre doldu ekranı](docs/screenshots/02-sure-doldu.png)
+
 ## Durum
 
 Bu README mevcut kaynak kodun davranışını özetler; güncelleme kaynağının güvenliği ve farklı Windows sürümlerindeki davranış ayrıca doğrulanmalıdır.

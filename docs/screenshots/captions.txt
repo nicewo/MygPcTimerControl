@@ -1,0 +1,2 @@
+01-geri-sayim.png | Çalışma süresi bitmeden son 30 saniyede ekranın köşesinde beliren geri sayım
+02-sure-doldu.png | Süre dolduğunda ekranı kaplayan uyarı ve izin verilen çalışma saatleri
